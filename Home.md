@@ -1,7 +1,5 @@
 # Capstone-Design-Class
-Savannah Ciak's wiki repository for capstone development. Kept private to keep ideas under wraps. 
-
-* Capstone Partner: Hadley Balmes
+Savannah Ciak and Hadley Balmes' wiki repository for capstone development. Kept private to keep ideas under wraps. 
 * Project: Cybersecurity Podcast
 
 # Capstone Topic Ideas
