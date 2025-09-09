@@ -8,4 +8,4 @@ We went into this semester dead-set on our idea for a cybersecurity podcast. How
 
 [[Topic 1 - Cybersecurity Podcast]]
 
-[[Topic 2 - TBD]]
+[[Topic 2 - The Vulnerabilities of Modern Vehicles]]
