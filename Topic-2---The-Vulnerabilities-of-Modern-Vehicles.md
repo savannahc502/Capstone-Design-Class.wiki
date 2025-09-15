@@ -18,8 +18,8 @@ By gathering intel on a vehicle and exploiting it ourselves using threat hunting
 
 ## **References**
 
-[1] https://www.caranddriver.com/news/a65941613/flipper-zero-car-theft-next-kia-boys-hack/
+1. https://www.caranddriver.com/news/a65941613/flipper-zero-car-theft-next-kia-boys-hack/
 
-[2] https://upstream.auto/resources/remotely-hacking-into-a-brand-new-car/ 
+1. https://upstream.auto/resources/remotely-hacking-into-a-brand-new-car/ 
 
-[3] https://www.secquest.co.uk/white-papers/car-hacking
+1. https://www.secquest.co.uk/white-papers/car-hacking
