@@ -10,11 +10,11 @@ By gathering intel on a vehicle and exploiting it ourselves using threat hunting
 
 ## **Scope**
 
-* __**Format & Frequency:__** Creating a malware analysis device to scan and hunt for vulnerabilities within modern vehicles. Using common cybersecurity tools and hardware to address issues. Around a 20 page research paper to contribute. 
+* _**Format & Frequency:**_ Creating a malware analysis device to scan and hunt for vulnerabilities within modern vehicles. Using common cybersecurity tools and hardware to address issues. Around a 20 page research paper to contribute. 
 
-* __**Target Audience:__** Professionals in the automotive engineering field
+* _**Target Audience:**_ Professionals in the automotive engineering field
 
-* __**Distribution:__** Looking to have a paper published online and a video demonstrating hardware on a vehicle (if available)
+* _**Distribution:**_ Looking to have a paper published online and a video demonstrating hardware on a vehicle (if available)
 
 ## **References**
 
