@@ -52,7 +52,8 @@ Women in Cybersecurity: The Lack of Representation and How We Can Mitigate It | 
 
 ***
 
-Topic 2: The Vulnerabilities of Modern Vehicles
+### Topic 2: The Vulnerabilities of Modern Vehicles
+
 **Problem Statement**
 
 With the advancement of modern vehicles, and the technologies inside them like onboard computers, wireless connectivity, and automated driving systems, these essential services are becoming increasingly vulnerable to cybersecurity threats. The ever growing digital integration within our daily drivers allows for more entry points for hackers to exploit software and target the layperson. 
