@@ -10,16 +10,16 @@ By gathering intel on a vehicle and exploiting it ourselves using threat hunting
 
 ## **Scope**
 
- ‐ Format & Frequency: Creating a malware analysis device to scan and hunt for vulnerabilities within modern vehicles. Using common cybersecurity tools and hardware to address issues. Around a 20 page research paper to contribute. 
+* __**Format & Frequency:__** Creating a malware analysis device to scan and hunt for vulnerabilities within modern vehicles. Using common cybersecurity tools and hardware to address issues. Around a 20 page research paper to contribute. 
 
- ‐ Target Audience: Professionals in the automotive engineering field
+* __**Target Audience:__** Professionals in the automotive engineering field
 
- ‐ Distribution: Looking to have a paper published online and a video demonstrating hardware on a vehicle (if available)
+* __**Distribution:__** Looking to have a paper published online and a video demonstrating hardware on a vehicle (if available)
 
 ## **References**
 
-https://www.caranddriver.com/news/a65941613/flipper-zero-car-theft-next-kia-boys-hack/
+[1] https://www.caranddriver.com/news/a65941613/flipper-zero-car-theft-next-kia-boys-hack/
 
-https://upstream.auto/resources/remotely-hacking-into-a-brand-new-car/ 
+[2] https://upstream.auto/resources/remotely-hacking-into-a-brand-new-car/ 
 
-https://www.secquest.co.uk/white-papers/car-hacking
+[3] https://www.secquest.co.uk/white-papers/car-hacking
