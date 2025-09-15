@@ -1,14 +1,14 @@
-### Topic 2: The Vulnerabilities of Modern Vehicles
+# Topic 2: The Vulnerabilities of Modern Vehicles
 
-**Problem Statement**
+## **Problem Statement**
 
 With the advancement of modern vehicles, and the technologies inside them like onboard computers, wireless connectivity, and automated driving systems, these essential services are becoming increasingly vulnerable to cybersecurity threats. The ever growing digital integration within our daily drivers allows for more entry points for hackers to exploit software and target the layperson. 
 
-**Proposed Solution**
+## **Proposed Solution**
 
 By gathering intel on a vehicle and exploiting it ourselves using threat hunting tactics, we can see what vulnerabilities stick out. After diligently analyzing and testing we can provide standards and enforce security measures within these vehicles. 
 
-**Scope**
+## **Scope**
 
  ‐ Format & Frequency: Creating a malware analysis device to scan and hunt for vulnerabilities within modern vehicles. Using common cybersecurity tools and hardware to address issues. Around a 20 page research paper to contribute. 
 
@@ -16,7 +16,7 @@ By gathering intel on a vehicle and exploiting it ourselves using threat hunting
 
  ‐ Distribution: Looking to have a paper published online and a video demonstrating hardware on a vehicle (if available)
 
-**References**
+## **References**
 
 https://www.caranddriver.com/news/a65941613/flipper-zero-car-theft-next-kia-boys-hack/
 
