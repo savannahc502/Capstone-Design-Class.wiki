@@ -12,7 +12,7 @@ We went into this semester dead-set on our idea for a cybersecurity podcast. How
 
 # Literature Review
 
-After selecting the Cybersecurity Podcast as our capstone project, we had to begin a background investigation to understand what solutions already exist for our problem statement. By analyzing previous work (academic papers, online articles, or practical implementations) we can identify gaps, limitations, or unexplored areas that justify the need for our own project. The goal is to show how our work builds upon or diverges from existing efforts, and why it still adds value.
+After selecting the Cybersecurity Podcast as our capstone project, we had to begin a background investigation to understand what solutions already exist for our [problem statement](https://github.com/savannahc502/Capstone-Design-Class/wiki/Topic-1---Cybersecurity-Podcast#problem-statement). By analyzing previous work (academic papers, online articles, or practical implementations) we can identify gaps, limitations, or unexplored areas that justify the need for our own project. The goal is to show how our work builds upon or diverges from existing efforts, and why it still adds value.
 
 [[Preliminary Research Notes]]
 
