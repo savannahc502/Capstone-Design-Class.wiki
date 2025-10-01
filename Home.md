@@ -1,6 +1,5 @@
 # Capstone-Design-Class
 Savannah Ciak and Hadley Balmes' wiki repository for capstone development. Kept private to keep ideas under wraps. 
-* Project: Cybersecurity Podcast
 
 # Capstone Topic Ideas
 
