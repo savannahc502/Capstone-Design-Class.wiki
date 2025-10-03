@@ -19,3 +19,6 @@ After selecting the Cybersecurity Podcast as our capstone project, we had to beg
 
 [[Literature Review]]
 
+# Methodology 
+
+[[Methodology Draft]]
