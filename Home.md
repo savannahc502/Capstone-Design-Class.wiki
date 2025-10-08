@@ -23,3 +23,13 @@ After selecting the Cybersecurity Podcast as our capstone project, we had to beg
 This page outlines our approach to planning and producing a cybersecurity podcast aimed at early-career professionals. It covers everything from episode structure and guest outreach to technical research, recording setup, and audience engagement.
 
 [[Methodology Draft]]
+
+# Weekly Progress Reports
+
+[[Preliminary Work / Progress Report - 1 ]]
+
+[[Preliminary Work / Progress Report - 2 ]]
+
+[[Preliminary Work / Progress Report - 3 ]]
+
+[[Preliminary Work / Progress Report - 4 ]]
