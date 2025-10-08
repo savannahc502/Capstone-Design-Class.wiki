@@ -20,5 +20,6 @@ After selecting the Cybersecurity Podcast as our capstone project, we had to beg
 [[Literature Review]]
 
 # Methodology 
+This page outlines our approach to planning and producing a cybersecurity podcast aimed at early-career professionals. It covers everything from episode structure and guest outreach to technical research, recording setup, and audience engagement.
 
 [[Methodology Draft]]
