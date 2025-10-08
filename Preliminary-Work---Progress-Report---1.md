@@ -1,11 +1,9 @@
 # Cybersecurity Podcast Progress Report
 
-## Planning Resources
-
 - [Planning Sheet](https://docs.google.com/spreadsheets/d/1lGAnB_QXWuofJ6_Hcv6FGxfJS9DuF8rIYkKOWSFudQ8/edit?gid=0#gid=0) created and actively maintained for tracking outreach, milestones, and guest coordination.
 - Podcast Title: **Layer 8 Lounge**
 
-### Why "Layer 8 Lounge"
+## Why "Layer 8 Lounge"
 
 We chose **Layer 8 Lounge** to highlight the human layer of cybersecurity -- where technical meets personal. While the podcast is rooted in diversity, we intentionally avoided making that the headline. Instead, we want listeners to tune in for authentic conversations that simplify technical topics for early-career professionals. 
 
