@@ -9,7 +9,7 @@ This section outlines the foundational tools and decisions guiding our podcast d
 
 ### Why "Layer 8 Lounge"
 
-We chose **Layer 8 Lounge** to highlight the human layer of cybersecurity—where technical meets personal. While the podcast is rooted in diversity, we intentionally avoided making that the headline. Instead, we want listeners to tune in for authentic conversations that demystify technical topics for early-career professionals. It’s about real people, real stories, and real struggles in tech.
+We chose **Layer 8 Lounge** to highlight the human layer of cybersecurity -- where technical meets personal. While the podcast is rooted in diversity, we intentionally avoided making that the headline. Instead, we want listeners to tune in for authentic conversations that simplify technical topics for early-career professionals. 
 
 ---
 
@@ -33,9 +33,9 @@ This timeline tracks our major deliverables and progress throughout the podcast 
 
 ## Guest List
 
-This table tracks potential podcast guests, their affiliations, outreach status, and relevant notes. Hadley has space to add additional contacts below.
+This table tracks potential podcast guests, their affiliations, outreach status, and relevant notes.
 
-| Guest Name         | Contact Info     | LinkedIn Profile                                               | Affiliation & Title                                           | Status       | Notes                                                                 |
+| Guest Name         | Contact | LinkedIn Profile                                               | Affiliation & Title                                           | Status       | Notes                                                                 |
 |--------------------|------------------|----------------------------------------------------------------|---------------------------------------------------------------|--------------|------------------------------------------------------------------------|
 | Lakysha Patnode    | Private          | [LinkedIn](https://www.linkedin.com/in/lakyshapatnode/)        | Champlain College, formerly NuHarbor Security                 | Email Sent   | Can speak on GRC                                                      |
 | Maril Vernon       | Private          | [LinkedIn](https://www.linkedin.com/in/marilvernon/)           | InfoSec                                                       | Not Contacted | Guest interested; reference from Duane; can speak on InfoSec          |
