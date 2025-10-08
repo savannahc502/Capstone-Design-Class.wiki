@@ -2,8 +2,6 @@
 
 ## Planning Resources
 
-This section outlines the foundational tools and decisions guiding our podcast development.
-
 - [Planning Sheet](https://docs.google.com/spreadsheets/d/1lGAnB_QXWuofJ6_Hcv6FGxfJS9DuF8rIYkKOWSFudQ8/edit?gid=0#gid=0) created and actively maintained for tracking outreach, milestones, and guest coordination.
 - Podcast Title: **Layer 8 Lounge**
 
