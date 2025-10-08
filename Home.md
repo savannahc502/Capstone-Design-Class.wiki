@@ -1,5 +1,5 @@
 # Capstone-Design-Class
-Savannah Ciak and Hadley Balmes' wiki repository for capstone development. Kept private to keep ideas under wraps. 
+Savannah Ciak and Hadley Balmes' wiki repository for capstone development. 
 
 # Capstone Topic Ideas
 
