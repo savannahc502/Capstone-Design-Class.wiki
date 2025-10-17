@@ -45,9 +45,9 @@ This table tracks potential podcast guests, their affiliations, outreach status,
 | Oliver Mustoe      | Private          | [LinkedIn](https://www.linkedin.com/in/oliver-j-mustoe/)       | CIP Cyber Security Engineer 1, VELCO                          | Not Contacted | Can speak on Security Engineering                                     |
 | Weiling Deng       | Private          | [LinkedIn](https://www.linkedin.com/in/weiling-deng-495a5b58/) | Assistant Professor, Champlain College                        | Not Contacted | Can speak on Digital Humanities                                       |
 | Duane Dunston      | Private          | [LinkedIn](https://www.linkedin.com/in/duane-dunston-ed-d-67a151195/) | Assistant Professor, Champlain College                        | Not Contacted | Can speak on Malware; referred Maril Vernon                          |
-| **[Add Contact]**  | Private          | _To be added by Hadley_                                        | _To be added by Hadley_                                       | Pending       | _To be added by Hadley_                                               |
-| **[Add Contact]**  | Private          | _To be added by Hadley_                                        | _To be added by Hadley_                                       | Pending       | _To be added by Hadley_                                               |
-| **[Add Contact]**  | Private          | _To be added by Hadley_                                        | _To be added by Hadley_                                       | Pending       | _To be added by Hadley_                                               |
+| **[Add Contact]**  | Private          | _To be added_                                        | _To be added_                                       | Pending       | _To be added_                                               |
+| **[Add Contact]**  | Private          | _To be added_                                        | _To be added_                                       | Pending       | _To be added_                                               |
+| **[Add Contact]**  | Private          | _To be added_                                        | _To be added_                                       | Pending       | _To be added_                                               |
 
 ---
 
@@ -65,12 +65,12 @@ This section includes faculty and staff who are supporting the podcast through r
 
 ## Website & Branding Updates
 
-### Podcast Logo
+### Podcast Logo Draft
 
-INSERT LOGO
+<img width="486" height="563" alt="logo draft" src="https://github.com/user-attachments/assets/7d50de53-c82c-41d8-85e8-044687188e62" />
 
 The podcast logo features an otter leaning casually beside the phrase "Layer 8 Lounge." This imagery captures the spirit of the show -- approachable, curious, and grounded in the human side of cybersecurity. Otters are clever, social creatures, and their relaxed posture in the logo reflects the tone we’re aiming for: informal yet insightful conversations that make technical topics accessible to early-career professionals.
 
 ### Website Research
 
-INSERT INFORMATION HERE
+Preliminary research and website development have begun. Hadley is using a code developer called Visual Studio code to attempt to replicate features from other websites that we'd like to incorporate into the project. 
