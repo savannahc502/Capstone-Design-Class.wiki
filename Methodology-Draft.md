@@ -51,6 +51,8 @@ Learn and apply basic audio editing techniques to ensure clarity and consistency
 Design and launch a dedicated webpage to host episodes and supplementary resources (e.g., transcripts, guest bios, topic research).
 * Design a logo and name for the podcast that captures the technical and human aspect of our podcast. 
 
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/44535ce3-7aa5-474e-a4cc-ae7abe0c16db" />
+
 ### Platform Posting 
 Set up podcast distribution on platforms like Spotify and YouTube
 
