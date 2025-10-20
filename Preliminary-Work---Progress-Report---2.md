@@ -35,4 +35,10 @@ This timeline tracks our major deliverables and progress throughout the podcast 
 
 | Name               | Contact Info     | LinkedIn Profile                                               | Affiliation & Title                                           | Notes                                                                 |
 |--------------------|------------------|----------------------------------------------------------------|---------------------------------------------------------------|------------------------------------------------------------------------|
-| Michael Mansfield     | Private          | [LinkedIn](https://www.linkedin.com/in/michael-mansfield-c/) | Cybersecurity Senior at Champlain College  | Creating podcast jingle. First draft of jingle: [hadley podcaststart.mp3](https://drive.google.com/file/d/1e8XIYvCKORYWFbsCOAZVY6ZSz7UMUVU3/view?usp=drive_link) |                        
+| Michael Mansfield     | Private          | [LinkedIn](https://www.linkedin.com/in/michael-mansfield-c/) | Cybersecurity Senior at Champlain College  | Creating podcast jingle. First draft of jingle: [hadley podcaststart.mp3](https://drive.google.com/file/d/1e8XIYvCKORYWFbsCOAZVY6ZSz7UMUVU3/view?usp=drive_link) |      
+
+
+# Website & Branding Updates
+
+_To be added to by Hadley_
+                  
