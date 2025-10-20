@@ -3,9 +3,7 @@
 - [Planning Sheet](https://docs.google.com/spreadsheets/d/1lGAnB_QXWuofJ6_Hcv6FGxfJS9DuF8rIYkKOWSFudQ8/edit?gid=0#gid=0) created and actively maintained for tracking outreach, milestones, and guest coordination.
 - Podcast Title: **Layer 8 Lounge**
 
-*** 
-
-## Project Milestones
+# Project Milestones
 
 This timeline tracks our major deliverables and progress throughout the podcast planning process up until this report. 
 
@@ -32,10 +30,9 @@ This timeline tracks our major deliverables and progress throughout the podcast 
 |             | → Date Set for Touring Radio Station                                       | Complete |
 |             | → Podcast Jingle Draft                                    | Complete |
 |             | → Visual Epsisode Creation Flow Chart by Savannah                               | Complete |
----
 
-## Addition to Resource List
+# Addition to Resource List
 
 | Name               | Contact Info     | LinkedIn Profile                                               | Affiliation & Title                                           | Notes                                                                 |
 |--------------------|------------------|----------------------------------------------------------------|---------------------------------------------------------------|------------------------------------------------------------------------|
-| Michael Mansfield     | Private          | [LinkedIn](https://www.linkedin.com/in/michael-mansfield-c/) | Cybersecurity Senior | Champlain College  | Creating podcast jingle.  First draft of jingle: [hadley podcaststart.mp3](https://drive.google.com/file/d/1e8XIYvCKORYWFbsCOAZVY6ZSz7UMUVU3/view?usp=drive_link) |                        
+| Michael Mansfield     | Private          | [LinkedIn](https://www.linkedin.com/in/michael-mansfield-c/) | Cybersecurity Senior at Champlain College  | Creating podcast jingle. First draft of jingle: [hadley podcaststart.mp3](https://drive.google.com/file/d/1e8XIYvCKORYWFbsCOAZVY6ZSz7UMUVU3/view?usp=drive_link) |                        
