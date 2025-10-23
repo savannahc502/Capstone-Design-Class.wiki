@@ -84,8 +84,13 @@ Michael Mansfields, a Computer Network & Cybersecurity Senior at Champlain Colle
 
 Hadley and Savannah provided feedback for improvement and are waiting on a new draft. 
 
-## Logo Updates
-_To be added to by Hadley_
+## Logo Updates:
+
+LOGO FINISHED, ON PERSONAL COMPUTER WILL BE ADDED ASAP
                   
 ## Website Dev Updates
-_To be added to by Hadley_
+Hadley is currently working on learning some Javascript and HTML. She has been watching this youtube series: Programming with Mosh, to gather the basics. Using Visual Studio Code as a code editor for the website.
+
+Able to gain inspo from a few websites linked below:
+- https://www.sbs.com.au/storyline/
+- https://lhbzr.com/work
