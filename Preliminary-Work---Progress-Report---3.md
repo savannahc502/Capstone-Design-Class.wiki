@@ -33,7 +33,7 @@ This timeline tracks our major deliverables and progress throughout the podcast 
 
 | Date        | Milestone Description                                                                 | Status      |
 |-------------|---------------------------------------------------------------------------------------|-------------|
-| 2025-10-27  | Progress Report #3                                                                    | This Report |
+| 2025-10-27  | **_Progress Report #3_**                                                                    | This Report |
 |             | → Website research continued by Hadley-Rae Balmes                                     | Continuous  |
 |             | → Editing Logo design by Hadley-Rae Balmes                                            | In Progress |
 | 2025-10-22  | Meeting with Andres Sanchez (Radio Tech)                                              | Complete    |
