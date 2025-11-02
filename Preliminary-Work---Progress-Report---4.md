@@ -1,3 +1,39 @@
+
+
+# Project Milestones
+
+This timeline tracks our major deliverables and progress throughout the podcast planning process up until this report. 
+
+### Previously Completed Milestones 
+These are the previously completed milestones. The list has been shorted and condensed for brevity’s sake, but the full timeline of events can still be viewed in previous reports. 
+
+| Date        | Milestone Description                                                                 |
+|-------------|---------------------------------------------------------------------------------------|
+| 2025-09-15  | _**Topic Selection Form submitted**_                                                  | 
+| 2025-09-29  | _**Literature Review completed**_                                                     | 
+| 2025-10-06  | _**Methodology Draft finalized**_                                                     | 
+| 2025-10-13  | _**Preliminary Work / Progress Report #1**_                                           |
+|             | → Website research initiated by Hadley-Rae Balmes                                     | 
+|             | → Guest list compiled by Savannah Ciak                                                | 
+| 2025-10-20  | _**Preliminary Work / Progress Report #2**_                                           | 
+|             | → Meeting with Van Dora [Notes](https://docs.google.com/document/d/1Slt7WH9wqJxyp5JT7mtdb9IBCavaWeMsGQ5wqByMtEE/edit?tab=t.0) |                                
+|             | → Date Set for Touring Radio Station                                                  | 
+|             | → Podcast Jingle Draft                                                                | 
+|             | → Visual Episode Creation Flow Chart by Savannah                                      | 
+| 2025-10-27  | **_Progress Report #3_**                                                              | 
+|             | → Meeting with Andres Sanchez (Radio Tech)                                              | 
+
+
+### New Milestones
+
+| Date        | Milestone Description                                                                 | Status      |
+|-------------|---------------------------------------------------------------------------------------|-------------|
+| 2025-11-02  | **_Progress Report #4**                                                               | This Report |
+|             | → Website research continued by Hadley-Rae Balmes                                     | Continuous  |
+|             | → Final Draft of Logo design by Hadley-Rae Balmes                                     | Complete |
+| 2025-11-02  | First episode's script draft                                                          | Complete |
+
+
 Script writing resources: 
 * https://www.claap.io/blog/interview-script
 
