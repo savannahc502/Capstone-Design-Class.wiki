@@ -31,10 +31,22 @@ These are the previously completed milestones. The list has been shorted and con
 | 2025-11-02  | **_Progress Report #4**                                                               | This Report |
 |             | → Website research continued by Hadley-Rae Balmes                                     | Continuous  |
 |             | → Final Draft of Logo design by Hadley-Rae Balmes                                     | Complete |
-| 2025-11-02  | First episode's script draft                                                          | Complete |
+|             | → First episode's script draft                                                        | Complete |
 
 
-Script writing resources: 
+*** 
+# The First Interview Script
+
+
+
+Script Writing Resource: 
 * https://www.claap.io/blog/interview-script
 
+## Next Steps
+
+*** 
+# Final Logo Draft
+
 <img width="402" height="440" alt="image" src="https://github.com/user-attachments/assets/e77b2061-32c8-436c-a216-ed5cf088dc96" />
+
+The final logo draft is complete and is ready for feedback
