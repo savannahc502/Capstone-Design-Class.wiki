@@ -62,4 +62,4 @@ Now that a majority of information and resources are set up, it's time to start 
 
 <img width="372" height="351" alt="image" src="https://github.com/user-attachments/assets/151fbf88-c766-4c23-a9f9-66fb75b0493b" />
                   
-
+Newest draft of the logo. 
