@@ -51,7 +51,7 @@ _**Script Writing Resource:**_
 * [ ] Share the script with Professor Van Dora for feedback
 * [ ] Review with Capstone Advisor Furkan for feedback
 * [ ] Schedule recording session at the radio station
-* [ ] Sent questions to LaKysha for preparation
+* [ ] Send questions to LaKysha for preparation
 
 
 ***
