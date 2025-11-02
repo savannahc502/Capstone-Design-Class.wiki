@@ -60,4 +60,4 @@ Now that a majority of information and resources are set up, it's time to start 
 
 ## Logo Update 
                   
-## Website Dev Updates
+
