@@ -1,4 +1,4 @@
 Script writing resources: 
 * https://www.claap.io/blog/interview-script
 
-<img width="740" height="786" alt="image" src="https://github.com/user-attachments/assets/3ff6296b-b0d7-4062-aca6-30adea346131" />
+<img width="402" height="440" alt="image" src="https://github.com/user-attachments/assets/e77b2061-32c8-436c-a216-ed5cf088dc96" />
