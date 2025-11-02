@@ -36,15 +36,21 @@ These are the previously completed milestones. The list has been shorted and con
 
 *** 
 # The First Interview Script
+This week, we completed the draft interview script for the first Layer 8 Lounge episode featuring Professor LaKysha Patnode. The episode will focus on Information Assurance and GRC in cybersecurity. The script is structured for a one-hour interview and includes warm-up questions, thematic blocks, quick questions, standardized questions for data collection, and references.
 
+_**Script Link:**_
+* (Google Drive Link)[https://docs.google.com/document/d/1oqjjPS7baHcDlLIpXdAFLPWsSAhxgvSEDCq43iNQEuM/edit?usp=sharing]
 
-
-Script Writing Resource: 
+_**Script Writing Resource: **_
 * https://www.claap.io/blog/interview-script
 
 ## Next Steps
+* [ ] Share the script with Professor Van Dora for feedback
+* [ ] Review with Capstone Advisor Furkan for feedback
+* [ ] Schedule recording session at the radio station
+* [ ] Sent questions to LaKysha for preparation
 
-*** 
+
 # Final Logo Draft
 
 <img width="402" height="440" alt="image" src="https://github.com/user-attachments/assets/e77b2061-32c8-436c-a216-ed5cf088dc96" />
