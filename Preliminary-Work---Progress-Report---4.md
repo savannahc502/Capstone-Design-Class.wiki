@@ -64,3 +64,10 @@ _**Script Writing Resource:**_
 The final logo draft is complete and is ready for feedback
 
 ## Website Updates
+
+ - I have made some good findings on the website, and some progress in visual studio code as well. 
+ - I took advantage of some templates and have been tinkering around with them as well. 
+ - One of my good friends is a little more fluent in VSC so I was able to ask for some opinions from him as well which was incredibly helpful, as he showed me some good tips and tricks. 
+ - I used these links this week to help me out a little more on VSC:
+* [ ] https://youtu.be/ndEFbDOsM6c?si=W-wcSDeZibVGmCII
+* [ ] https://youtu.be/beJ8fDbX9vs?si=irPSdt59xr-BtQw2
