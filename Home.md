@@ -24,6 +24,8 @@ This page outlines our approach to planning and producing a cybersecurity podcas
 
 [[Methodology Draft]]
 
+[[Methodology Final]] 
+
 # Weekly Progress Reports
 
 [[Preliminary Work / Progress Report - 1 ]]
