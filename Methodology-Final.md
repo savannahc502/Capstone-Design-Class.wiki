@@ -36,10 +36,10 @@ Remote Recording:
 ## Episode Structure Development
 
 Each episode follows a consistent structure:
-* Intro – Host welcome and episode overview
-* Technical Segment – Simplified explanation of a cybersecurity concept
-* Guest Interview – Guided conversation with a cybersecurity professional
-* Closing – Summary
+* Intro - Host welcome and episode overview
+* Technical Segment - Simplified explanation of a cybersecurity concept
+* Guest Interview - Guided conversation with a cybersecurity professional
+* Closing - Summary
 
 ## Topic Selection
 * Select cybersecurity topics that are technically relevant and accessible to early-career professionals.
