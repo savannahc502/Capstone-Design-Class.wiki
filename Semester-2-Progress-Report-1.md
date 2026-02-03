@@ -1,4 +1,4 @@
-<img width="1532" height="1562" alt="layer8lounge" src="https://github.com/user-attachments/assets/e6b1925f-a33f-42eb-89fa-f41001726ce8" />
+<img width="383" height="390.5" alt="layer8lounge" src="https://github.com/user-attachments/assets/e6b1925f-a33f-42eb-89fa-f41001726ce8" />
 
 # Cybersecurity Podcast Progress Report
 
