@@ -1,3 +1,5 @@
+<img width="1532" height="1562" alt="layer8lounge" src="https://github.com/user-attachments/assets/e6b1925f-a33f-42eb-89fa-f41001726ce8" />
+
 # Cybersecurity Podcast Progress Report
 
 - [Planning Sheet](https://docs.google.com/spreadsheets/d/1lGAnB_QXWuofJ6_Hcv6FGxfJS9DuF8rIYkKOWSFudQ8/edit?gid=0#gid=0) created and actively maintained for tracking outreach, milestones, and guest coordination.
