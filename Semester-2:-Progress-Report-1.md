@@ -47,7 +47,7 @@ The first few weeks of the semester has been marked by getting recording off the
 |             | → Website creation and drafting                          | In Progress |
 |             | → Third episode's script draft                           | In Progress |
 
-### First Episode
+# First Episode
 
 The first episode of the podcast was a success. Recorded on January 13th with Professor LaKysha Patnode, it showcased the strength of our preparation and the clarity of our planning process. One key takeaway was the importance of allowing the conversation to unfold naturally rather than sticking too rigidly to the script. By the second half of the episode, we found our rhythm and the dialogue became more fluid -- a dynamic we plan to lean into for future recordings.
 
@@ -64,7 +64,7 @@ After the transcript is created and the edited audio file delivered by Andres, r
 
 Looking at this chart, once the transcript is done the first epsiode will be in the third phase. 
 
-### Second Episode
+# Second Episode
 
 The second episode was completed on January 23rd with Molly Shapiro, Champlain College Alumni who works as a SOC Analyst. 
 
