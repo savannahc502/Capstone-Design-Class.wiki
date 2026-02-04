@@ -1,6 +1,6 @@
-<img width="383" height="390.5" alt="layer8lounge" src="https://github.com/user-attachments/assets/e6b1925f-a33f-42eb-89fa-f41001726ce8" />
+# Cybersecurity Podcast Progress Report #1
 
-# Cybersecurity Podcast Progress Report
+<img width="383" height="390.5" alt="layer8lounge" src="https://github.com/user-attachments/assets/e6b1925f-a33f-42eb-89fa-f41001726ce8" />
 
 - [Planning Sheet](https://docs.google.com/spreadsheets/d/1lGAnB_QXWuofJ6_Hcv6FGxfJS9DuF8rIYkKOWSFudQ8/edit?gid=0#gid=0) created and actively maintained for tracking outreach, milestones, and guest coordination.
 - Podcast Title: **Layer 8 Lounge**
