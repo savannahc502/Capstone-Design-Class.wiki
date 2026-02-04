@@ -71,13 +71,14 @@ The second episode was completed on January 23rd with Molly Shapiro, Champlain C
 
 One issue we ran into with this recording was noise outside of the room. To hopefully resolve this issue in the future, I have created [this poster](https://drive.google.com/file/d/1qDFhqaJwjuW3BvDGlt2moVSwvc0swE5u/view?usp=sharing) to hang outside of the studio during recordings: 
 
-[Recording in Progress Flier.pdf](https://github.com/user-attachments/files/25066697/Recording.in.Progress.Flier.pdf)
+<img width="233" height="315" alt="image" src="https://github.com/user-attachments/assets/4cae5ee9-0753-47b5-addb-0a4ff3d478d2" />
 
 # Immediate Next Steps
 These are the goals we are currently working on or plan to start working on within the next week. 
 
 * [ ] Complete the third podcast Script
-  * [ ] Either Weiling or Ginter, as both are scheduled
-* [ ] Review with Capstone Advisor Furkan
-* [ ] Schedule recording session with next interviewee at the radio station
-* [ ] Send questions to next interviewee
+  * [ ] David Ginter, recording setup for February 17th at 11:15 a.m.
+* [ ] Complete the fourth podcast Script
+  * [ ] Weiling Deng, recording setup for March 3rd at 8:30 a.m.
+* [ ] Second with Capstone Advisor Furkan (needs to be scheduled)
+* [ ] Schedule recording session with the next interviewees (five and six) at the radio station
