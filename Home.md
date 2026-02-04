@@ -26,7 +26,7 @@ This page outlines our approach to planning and producing a cybersecurity podcas
 
 [[Methodology Final]] 
 
-# Weekly Progress Reports
+# Semester One Progress Reports
 
 [[Preliminary Work / Progress Report - 1 ]]
 
@@ -35,3 +35,7 @@ This page outlines our approach to planning and producing a cybersecurity podcas
 [[Preliminary Work / Progress Report - 3 ]]
 
 [[Preliminary Work / Progress Report - 4 ]]
+
+# Semester Two Progress Reports 
+
+[[Semester 2: Progress Report 1]]
