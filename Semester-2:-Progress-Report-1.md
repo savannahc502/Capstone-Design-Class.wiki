@@ -58,7 +58,11 @@ The first episode of the podcast was a success. Recorded on January 13th with Pr
 
 Currently, Savannah is working on the transcript of the episode. This process uses Adobe Preimere to create an auto-generated transcript, which then needs to be edited for accuracy and to match the edited audio. 
 
-After the transcript is created and the edited audio file delivered by Andres, research on the related topic that will be posted on the website can begin. 
+After the transcript is created and the edited audio file delivered by Andres, research on the related topic that will be posted on the website can begin. This fits into the workflow we created previously: 
+
+<img width="370" height="505" alt="image" src="https://github.com/user-attachments/assets/4910cd86-35f6-49ba-b226-6f372b3747a7" />
+
+Looking at this chart, once the transcript is done the first epsiode will be in the third phase. 
 
 ### Second Episode
 
