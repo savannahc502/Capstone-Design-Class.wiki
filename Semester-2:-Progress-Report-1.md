@@ -9,7 +9,7 @@
 
 This timeline tracks our major deliverables and progress throughout the podcast planning process up until this report.
 
-### Previously Completed Milestones 
+## Previously Completed Milestones 
 These are the previously completed milestones. The list has been shorted and condensed for brevity’s sake, but the full timeline of events can still be viewed in previous reports. 
 
 | Date        | Milestone Description                                                                 |
@@ -27,28 +27,57 @@ These are the previously completed milestones. The list has been shorted and con
 |             | → Visual Episode Creation Flow Chart by Savannah                                      | 
 | 2025-10-27  | **_Progress Report #3_**                                                              | 
 |             | → Meeting with Andres Sanchez (Radio Tech)                                            | 
-| 2025-11-02  | **_Progress Report #4**                                                               |
+| 2025-11-02  | **_Progress Report #4_**                                                              |
 |             | → Website research continued by Hadley-Rae Balmes                                     |
 |             | → Final Draft of Logo design by Hadley-Rae Balmes                                     |
 |             | → First episode's script draft                                                        |
-| 2026-01-13  | → First episode's recording                                                           |
-|             | → Second episode's script draft                                                       |
-| 2026-01-23  | → Second episode's recording                                                          |
 
 
+## New Milestones
 
-### New Milestones
+The first few weeks of the semester has been marked by getting recording off the ground, transcript writing, script research, and emails. 
 
-| Date        | Milestone Description                                                                 | Status      |
-|-------------|---------------------------------------------------------------------------------------|-------------|
-| 2026-02-03  | **_Progress Report #5**                                                               | This Report |
-|             | → Website research continued by Hadley-Rae Balmes                                     | Continuous  |
-|             | → Website creation and drafting                                                       | In Progress |
-|             | → Third episode's script draft                                                        | In Progress |
+| Date        | Milestone Description                                    | Status      | 
+|-------------|----------------------------------------------------------|-------------|
+| 2026-01-13  | → First episode's recording with LaKysha                 | Done        | 
+|             | → Second episode's script draft                          | Done        |
+| 2026-01-23  | → Second episode's recording with Molly                  | Done        |
+| 2026-02-03  | **_Progress Report #5_**                                 | This Report |
+|             | → Website research continued by Hadley-Rae Balmes        | Continuous  |
+|             | → Website creation and drafting                          | In Progress |
+|             | → Third episode's script draft                           | In Progress |
 
+### First Episode
 
-## Next Steps
-* [ ] Start on third podcast Script
+The first episode of the podcast was a success. Recorded on January 13th with Professor LaKysha Patnode, it showcased the strength of our preparation and the clarity of our planning process. One key takeaway was the importance of allowing the conversation to unfold naturally rather than sticking too rigidly to the script. By the second half of the episode, we found our rhythm and the dialogue became more fluid -- a dynamic we plan to lean into for future recordings.
+
+| Documents    | Links |
+| ------------ | ----- |
+| Raw Audio    | [Link](https://drive.google.com/file/d/1TDGa0_ZGcvzSIaqTkywIleGA9itjwxXi/view?usp=drive_link)|
+| Interview Script | [Link](https://docs.google.com/document/d/1oqjjPS7baHcDlLIpXdAFLPWsSAhxgvSEDCq43iNQEuM/edit?usp=drive_link) | 
+
+Currently, Savannah is working on the transcript of the episode. This process uses Adobe Preimere to create an auto-generated transcript, which then needs to be edited for accuracy and to match the edited audio. 
+
+After the transcript is created and the edited audio file delivered by Andres, research on the related topic that will be posted on the website can begin. 
+
+### Second Episode
+
+The second episode was completed on January 23rd with Molly Shapiro, Champlain College Alumni who works as a SOC Analyst. 
+
+| Documents    | Links |
+| ------------ | ----- |
+| Raw Audio    | [Link](https://drive.google.com/file/d/1JWctJzxBRqdxVlaWKOzuwNqkzZ7uo5Jn/view?usp=sharing)|
+| Interview Script | [Link](https://docs.google.com/document/d/1ocGI0spkd9up-ZK2Wdqds7y4kNzf9iQFtFiYssKMycw/edit?usp=sharing) | 
+
+One issue we ran into with this recording was noise outside of the room. To hopefully resolve this issue in the future, I have created [this poster](https://drive.google.com/file/d/1qDFhqaJwjuW3BvDGlt2moVSwvc0swE5u/view?usp=sharing) to hang outside of the studio during recordings: 
+
+[Recording in Progress Flier.pdf](https://github.com/user-attachments/files/25066697/Recording.in.Progress.Flier.pdf)
+
+# Immediate Next Steps
+These are the goals we are currently working on or plan to start working on within the next week. 
+
+* [ ] Complete the third podcast Script
+  * [ ] Either Weiling or Ginter, as both are scheduled
 * [ ] Review with Capstone Advisor Furkan
 * [ ] Schedule recording session with next interviewee at the radio station
 * [ ] Send questions to next interviewee
