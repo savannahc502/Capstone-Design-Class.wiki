@@ -32,7 +32,7 @@ The past two weeks have focused on outreach to new guests, transcript developmen
 |-------------|----------------------------------------------------------|-------------|
 | 2026-02-10  | → Outreach to Jessica Turner (NuHarbor Security)         | Done        |
 |             | → Outreach to Oliver Mustoe (VELCO)                      | Done        |
-| 2026-02-14  | → Questions drafted and sent to David Ginter             | Done        |
+| 2026-02-14  | → Questions drafted and sent to David Ginter [Link](https://docs.google.com/document/d/1QtC-tS1msCg4n2esHJHB_aRzDycx70pmzfzRm3gjPuA/edit?usp=sharing)            | Done        |
 | 2026-02-15  | → First episode edited version received                  | Done        |
 | 2026-02-17  | → Recording with David Ginter                            | Upcoming on 2026-02-17 |
 | 2026-02-24  | → Second meeting with Capstone Advisor Furkan            | Scheduled for 2026-02-24 |
