@@ -48,7 +48,8 @@ The past two weeks have focused on outreach to new guests, transcript developmen
 The transcript for Episode One is nearly complete. Adobe Premiere’s auto‑generated transcript has been used as a base, and manual editing is underway to ensure accuracy and alignment with the edited audio.
 
 We also received the edited version of the episode from Andres.  
-**Edited Audio:** _Insert link here once available_
+* **Edited Audio:** [Link](https://drive.google.com/file/d/12J5VmfcmusJCTorIDcfExilMPaosd3sI/view?usp=drive_link)
+* [Link to Private Google Folder with audios and transcripts](https://drive.google.com/drive/folders/1izBw6T6Pw0V_6pVwlFCZ3Kw7hcRV9bln?usp=drive_link) 
 
 Next steps include:
 - Listening to the edited version and providing feedback to Andres  
@@ -69,14 +70,16 @@ Work has begun on the transcript for Episode Two. The same workflow is being use
 
 This transcript will follow immediately after Episode One’s completion.
 
+[Link to Private Google Folder with audios and transcripts](https://drive.google.com/drive/folders/157yWqP82ApD7L8MoU5dHXiLSPw0lwjDe?usp=drive_link)
+
 ---
 
 # Outreach & Guest Coordination
 
 We have expanded our pool of potential interviewees:
 
-- **Jessica Turner**, NuHarbor Security — contacted via LinkedIn  
-- **Oliver Mustoe**, CIP Cyber Security Engineer I at VELCO — contacted via LinkedIn  
+- **Jessica Turner**, NuHarbor Security - contacted via LinkedIn  
+- **Oliver Mustoe**, CIP Cyber Security Engineer I at VELCO - contacted via LinkedIn  
 
 This brings our current guest status to:
 - **2 recordings completed**  
@@ -88,17 +91,15 @@ This brings our current guest status to:
 
 # Immediate Next Steps
 
-These are the goals for the upcoming week:
+These are the goals for the upcoming weeks:
 
 * [ ] Record Episode Three  
-  * [ ] **David Ginter** — February 17th at 11:15 a.m.
+  * [ ] **David Ginter** - February 17th at 11:15 a.m.
 * [ ] Record Episode Four  
-  * [ ] **Weiling Deng** — March 3rd at 8:30 a.m.
+  * [ ] **Weiling Deng** - March 3rd at 8:30 a.m.
 * [ ] Continue transcript editing for Episodes 1 & 2  
 * [ ] Provide feedback on Episode One’s edited audio  
 * [ ] Second meeting with Capstone Advisor **Furkan** — February 24th at 1:50 p.m.  
 * [ ] Continue outreach follow‑ups with Jessica Turner and Oliver Mustoe  
-* [ ] Schedule recording sessions for interviewees five and six  
 * [ ] Website layout testing and template refinement (Hadley)
 
----
