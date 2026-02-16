@@ -39,7 +39,6 @@ The past two weeks have focused on outreach to new guests, transcript developmen
 | Ongoing     | → Website design testing by Hadley using templates       | Continuous  |
 | Ongoing     | → Transcript editing for Episodes 1 & 2                  | In Progress |
 
----
 
 # Episode Production Updates
 
@@ -60,7 +59,6 @@ This will move Episode One fully into the third phase of the workflow:
 
 <img width="370" height="505" alt="image" src="https://github.com/user-attachments/assets/4910cd86-35f6-49ba-b226-6f372b3747a7" />
 
----
 
 ## Second Episode
 
@@ -71,8 +69,6 @@ Work has begun on the transcript for Episode Two. The same workflow is being use
 This transcript will follow immediately after Episode One’s completion.
 
 [Link to Private Google Folder with audios and transcripts](https://drive.google.com/drive/folders/157yWqP82ApD7L8MoU5dHXiLSPw0lwjDe?usp=drive_link)
-
----
 
 # Outreach & Guest Coordination
 
@@ -87,7 +83,6 @@ This brings our current guest status to:
 - **3 prospective interviewees contacted**  
 - **2 upcoming recordings scheduled**  
 
----
 
 # Immediate Next Steps
 
