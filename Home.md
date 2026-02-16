@@ -39,3 +39,5 @@ This page outlines our approach to planning and producing a cybersecurity podcas
 # Semester Two Progress Reports 
 
 [[Semester 2: Progress Report 1]]
+
+[[Semester 2: Progress Report 2]]
