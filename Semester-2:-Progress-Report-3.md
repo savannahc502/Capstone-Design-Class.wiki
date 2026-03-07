@@ -28,7 +28,7 @@ We now have the final audio and transcript for episode one with LaKysha, and itâ
 
 Final Audio: [Link](https://drive.google.com/file/d/12J5VmfcmusJCTorIDcfExilMPaosd3sI/view?usp=drive_link)
 
-Final Transcript: [Link]
+Final Transcript: [Link](https://docs.google.com/document/d/1uUKFcHixzZlLuuV47PhFjfcx-iKc50IBTA86fEUcQvk/edit?usp=sharing)
 
 Next steps include:
 - [ ] Supplemental research 
@@ -40,7 +40,7 @@ We have emailed the Wave Radio Station for an update on the editing of the secon
 * Raw Audio: [Link](https://drive.google.com/file/d/1JWctJzxBRqdxVlaWKOzuwNqkzZ7uo5Jn/view?usp=sharing)
 
 The transcript has been completed. 
-* Final Transcript: [Link]
+* Final Transcript: [Link](https://docs.google.com/document/d/1_X0sGssEmmK8aVkDr-XdOLwVJ9r3SGpa01vQ-pqKF9I/edit?usp=sharing)
 
 Next steps include: 
 - [ ] Awaiting to review the final audio
@@ -68,7 +68,7 @@ We have emailed the Wave Radio Station for an update on the editing of the fourt
 * Raw Audio: [Link](https://drive.google.com/file/d/12Yo0yANmK11tC0o4-TaRxCtvFtPlnNGD/view?usp=drive_link)
 
 The transcript has been completed. 
-* Final Transcript: [Link]
+* Final Transcript: [Link](https://docs.google.com/document/d/1H2hf9rFY9vkIBcSm4p5eQ6YkCA77l7I3d9VEttmIt7E/edit?usp=sharing)
 
 Next steps include: 
 - [ ] Awaiting to review the final audio
@@ -81,7 +81,7 @@ The draft of our website is now live! A working website link to our Wix site can
 
 # Outreach & Guest Coordination
 
-We have recieved confirmed interest from the following individuals and have begun setting up recording times: 
+We have received confirmed interest from the following individuals and have begun setting up recording times: 
 - **Jessica Turner**, NuHarbor Security 
 - **Oliver Mustoe**, CIP Cyber Security Engineer I at VELCO
 
