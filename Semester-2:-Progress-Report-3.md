@@ -15,14 +15,14 @@ This timeline reflects progress made since the previous report and highlights ne
 | 2026-02-16  | [Semester 2: Progress Report 2](https://github.com/savannahc502/Capstone-Design-Class/wiki/Semester-2%3A-Progress-Report-2) |                      
 | 2026-02-17  | NEW → Recording with David Ginter                                                     |
 | 2026-03-03  | NEW → Recording with Weiling Deng                                                     |
-| 2026-03-03  | NEW → _**Semester 2: Progress Report 3 (this page)**_                                            |
+| 2026-03-03  | NEW → _**Semester 2: Progress Report 3 (this page)**_                                 |
 
 
 # Episode Production Updates
 
 ## First Episode (LaKysha)
 
-The editing of the transcriptst were taking way too long. During a meeting with our capstone advisor, he recommended using AI to help automate the editing of the transcripts. This proved to be much more efficient. 
+The editing of the transcripts were taking way too long. During a meeting with our capstone advisor, he recommended using AI to help automate the editing of the transcripts. This proved to be much more efficient. 
 
 We now have the final audio and transcript for episode one with LaKysha, and it’s ready to be added to the website. This episode will serve as our test case - we’ll iteratively adjust the placement of the podcast and its upcoming supplemental research on the site until we’re satisfied with a format that can be replicated for future episodes.
 
@@ -36,7 +36,7 @@ Next steps include:
 
 ## Second Episode (Molly) 
 
-We have sent an email to the Wave Radio Station for an update on the editing of the second episode. We have requested that radio tech Izzy Hughes be pulled in to help edit alongside Andres Sanchez to help expedite the process.
+We have emailed the Wave Radio Station for an update on the editing of the second episode. We have requested that radio tech Izzy Hughes be pulled in to help edit alongside Andres Sanchez to help expedite the process.
 * Raw Audio: [Link](https://drive.google.com/file/d/1JWctJzxBRqdxVlaWKOzuwNqkzZ7uo5Jn/view?usp=sharing)
 
 The transcript has been completed. 
@@ -64,7 +64,7 @@ Next steps include:
 
 The recording of episode four was completed on March 3rd, 2026. 
 
-We have sent an email to the Wave Radio Station for an update on the editing of the fourth episode. We have requested that radio tech Izzy Hughes be pulled in to help edit alongside Andres Sanchez to help expedite the process.
+We have emailed the Wave Radio Station for an update on the editing of the fourth episode. We have requested that radio tech Izzy Hughes be pulled in to help edit alongside Andres Sanchez to help expedite the process.
 * Raw Audio: [Link](https://drive.google.com/file/d/12Yo0yANmK11tC0o4-TaRxCtvFtPlnNGD/view?usp=drive_link)
 
 The transcript has been completed. 
@@ -78,3 +78,33 @@ Next steps include:
 # Website Development 
 
 The draft of our website is now live! A working website link to our Wix site can be found here: https://hadley-raebalmes.wixsite.com/layer8lounge
+
+# Outreach & Guest Coordination
+
+We have recieved confirmed interest from the following individuals and have begun setting up recording times: 
+- **Jessica Turner**, NuHarbor Security 
+- **Oliver Mustoe**, CIP Cyber Security Engineer I at VELCO
+
+We have received confirmed interest from the following individuals and are waiting to setup a recording time: 
+- **Maril Vernon**, InfoSec | Reference from Duane Dunston
+- **Laila Martinez**, Associate Consultant at CrowdStrike | Recent Graduate of Champlain College
+- **Duane Dunston**, Assistant Professor at Champlain College
+
+This brings our current guest status to:
+- **4 recordings completed**  
+  - **1 is complete**
+  - **2 are being edited**  
+- **2 interviewees being scheduled**  
+- **2 interviewees interested**  
+
+
+# Immediate Next Steps
+
+These are the goals for the upcoming weeks:
+* [ ] Schedule Episode Five (Jess)
+* [ ] Schedule Episode Six (Oliver) 
+* [ ] Transcript for Episode Three once the audio is received   
+* [ ] Continue follow‑ups in the editing of the audios 
+* [ ] Website layout testing and template refinement (Hadley)
+* [ ] Preliminary results report
+* [ ] Midterm presentation 
