@@ -39,11 +39,12 @@ Next steps include:
 We have emailed the Wave Radio Station for an update on the editing of the second episode. We have requested that radio tech Izzy Hughes be pulled in to help edit alongside Andres Sanchez to help expedite the process.
 * Raw Audio: [Link](https://drive.google.com/file/d/1JWctJzxBRqdxVlaWKOzuwNqkzZ7uo5Jn/view?usp=sharing)
 
-The transcript has been completed. 
-* Final Transcript: [Link](https://docs.google.com/document/d/1_X0sGssEmmK8aVkDr-XdOLwVJ9r3SGpa01vQ-pqKF9I/edit?usp=sharing)
+The transcript is in process. 
+* Draft Transcript: [Link](https://docs.google.com/document/d/1_X0sGssEmmK8aVkDr-XdOLwVJ9r3SGpa01vQ-pqKF9I/edit?usp=sharing)
 
 Next steps include: 
 - [ ] Awaiting to review the final audio
+- [ ] Finish Transcript
 - [ ] Supplemental research 
 - [ ] Placement on the website
 
@@ -67,11 +68,12 @@ The recording of episode four was completed on March 3rd, 2026.
 We have emailed the Wave Radio Station for an update on the editing of the fourth episode. We have requested that radio tech Izzy Hughes be pulled in to help edit alongside Andres Sanchez to help expedite the process.
 * Raw Audio: [Link](https://drive.google.com/file/d/12Yo0yANmK11tC0o4-TaRxCtvFtPlnNGD/view?usp=drive_link)
 
-The transcript has been completed. 
-* Final Transcript: [Link](https://docs.google.com/document/d/1H2hf9rFY9vkIBcSm4p5eQ6YkCA77l7I3d9VEttmIt7E/edit?usp=sharing)
+The transcript is in process. 
+* Draft Transcript: [Link](https://docs.google.com/document/d/1H2hf9rFY9vkIBcSm4p5eQ6YkCA77l7I3d9VEttmIt7E/edit?usp=sharing)
 
 Next steps include: 
 - [ ] Awaiting to review the final audio
+- [ ] Finish Transcript
 - [ ] Supplemental research 
 - [ ] Placement on the website
 
