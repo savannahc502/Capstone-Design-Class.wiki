@@ -2,19 +2,20 @@
 
 <img width="383" height="390.5" alt="layer8lounge" src="https://github.com/user-attachments/assets/e6b1925f-a33f-42eb-89fa-f41001726ce8" />
 
-This timeline reflects progress made since the previous report and highlights new developments in outreach, recording, and production.
+The Planning Sheet continues to be actively maintained for outreach tracking, milestone planning, and guest coordination.  
+* The planning sheet can be found [here](https://docs.google.com/spreadsheets/d/1lGAnB_QXWuofJ6_Hcv6FGxfJS9DuF8rIYkKOWSFudQ8/edit?usp=sharing)
 
 ## Milestones
-(Condensed for brevity; full details available in earlier reports.)
+
+This timeline reflects progress made since the previous report and highlights new developments in outreach, recording, and production. It is condensed for brevity; full details are available in earlier reports.
 
 | Date        | Milestone Description                                                                 |
 | ----------- | ------------------------------------------------------------------------------------- |
-| 2025-10-27  | _**Progress Report #3**_                                                              |
-| 2025-11-02  | _**Progress Report #4**_                                                              |
-| 2026-02-03  | _**Progress Report #5**_                                                              |
+| 2026-02-03  | [Semester 2: Progress Report 1](https://github.com/savannahc502/Capstone-Design-Class/wiki/Semester-2%3A-Progress-Report-1) |
+| 2026-02-16  | [Semester 2: Progress Report 2](https://github.com/savannahc502/Capstone-Design-Class/wiki/Semester-2%3A-Progress-Report-2) |                      
 | 2026-02-17  | NEW → Recording with David Ginter                                                     |
 | 2026-03-03  | NEW → Recording with Weiling Deng                                                     |
-| 2026-03-03  | NEW → _**Progress Report #6 (this page)**_                                            |
+| 2026-03-03  | NEW → _**Semester 2: Progress Report 3 (this page)**_                                            |
 
 
 # Episode Production Updates
