@@ -8,6 +8,7 @@ This timeline reflects progress made since the previous report and highlights ne
 (Condensed for brevity; full details available in earlier reports.)
 
 | Date        | Milestone Description                                                                 |
+| ----------- | ------------------------------------------------------------------------------------- |
 | 2025-10-27  | _**Progress Report #3**_                                                              |
 | 2025-11-02  | _**Progress Report #4**_                                                              |
 | 2026-02-03  | _**Progress Report #5**_                                                              |
