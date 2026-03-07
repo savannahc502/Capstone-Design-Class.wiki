@@ -1,4 +1,4 @@
-# Cybersecurity Podcast Progress Report #3
+# Cybersecurity Podcast Progress Report #6
 
 <img width="383" height="390.5" alt="layer8lounge" src="https://github.com/user-attachments/assets/e6b1925f-a33f-42eb-89fa-f41001726ce8" />
 
@@ -9,7 +9,7 @@
 
 This timeline reflects progress made since the previous report and highlights new developments in outreach, recording, and production.
 
-## Milestones
+## Previously Completed Milestones
 (Condensed for brevity; full details available in earlier reports.)
 
 | Date        | Milestone Description                                                                 |
@@ -22,51 +22,48 @@ This timeline reflects progress made since the previous report and highlights ne
 | 2025-10-27  | _**Progress Report #3**_                                                              |
 | 2025-11-02  | _**Progress Report #4**_                                                              |
 | 2026-02-03  | _**Progress Report #5**_                                                              |
-| 2026-02-17  | NEW → Recording with David Ginter                                                     |
-| 2026-03-03  | NEW → Recording with Weiling Deng                                                     |
-| 2026-03-03  | NEW → _**Progress Report #6 (this page)**_                                            |
+| 2026-02-17  | → Recording with David Ginter                                                         |
+| 2026-03-03  | → Recording with Weiling Deng                                                         |
 
+
+# New Milestones
 
 # Episode Production Updates
 
-## First Episode (LaKysha)
+## First Episode
 
-The editing of the transcriptst were taking way too long. During a meeting with our capstone advisor, he recommended using AI to help automate the editing of the transcripts. This proved to be much more efficient. 
+The transcript for Episode One is nearly complete. Adobe Premiere’s auto‑generated transcript has been used as a base, and manual editing is underway to ensure accuracy and alignment with the edited audio.
 
-We now have the final audio and transcript for episode one with LaKysha, and it’s ready to be added to the website. This episode will serve as our test case - we’ll iteratively adjust the placement of the podcast and its upcoming supplemental research on the site until we’re satisfied with a format that can be replicated for future episodes.
-
-Final Audio: [Link](https://drive.google.com/file/d/12J5VmfcmusJCTorIDcfExilMPaosd3sI/view?usp=drive_link)
-Final Transcript: [Link]
+We also received the edited version of the episode from Andres.  
+* **Edited Audio:** [Link](https://drive.google.com/file/d/12J5VmfcmusJCTorIDcfExilMPaosd3sI/view?usp=drive_link)
+* [Link to Private Google Folder with audios and transcripts](https://drive.google.com/drive/folders/1izBw6T6Pw0V_6pVwlFCZ3Kw7hcRV9bln?usp=drive_link) 
 
 Next steps include:
-- Supplemental research 
-- Testing placement on the website
+- Listening to the edited version and providing feedback to Andres  
+- Sending the edited episode to Weiling, who requested an example for her own preparation  
+- Beginning topic research for the website once the transcript is finalized  
 
-## Second Episode (Molly) 
+This will move Episode One fully into the third phase of the workflow:
 
-We have sent an email to the Wave Radio Station for an update on the editing of the second episode. We have requested that radio tech Izzy Hughes be pulled in to help edit alongside Andres Sanchez to help expedite the process.
-* Raw Audio: [Link](https://drive.google.com/file/d/1JWctJzxBRqdxVlaWKOzuwNqkzZ7uo5Jn/view?usp=sharing)
+<img width="370" height="505" alt="image" src="https://github.com/user-attachments/assets/4910cd86-35f6-49ba-b226-6f372b3747a7" />
 
-The transcript has been completed. 
-* Final Transcript: [Link]
+## Second Episode
 
-Next steps include: 
-- Awaiting to review the final audio
-- Supplemental research 
-- Placement on the website
+Work has begun on the transcript for Episode Two. The same workflow is being used:  
+- Auto‑generate transcript in Adobe Premiere  
+- Manually review and correct for accuracy  
 
-## Third Episode (Ginter) 
+This transcript will follow immediately after Episode One’s completion.
 
-The recording of episode three was completed on February 17th, 2026. 
+[Link to Private Google Folder with audios and transcripts](https://drive.google.com/drive/folders/157yWqP82ApD7L8MoU5dHXiLSPw0lwjDe?usp=drive_link)
 
-Since this recording was done in the sound studio, we have not yet recieved a raw or edited audio file of the session. On March 6th, 2026, an email was sent to the sound studio to request the file so it can be sent to our editors. 
+## Third Episode 
 
-Next steps include: 
-- Awaiting the raw audio
-- Create the transcript
-- Await the edited audio 
-- Supplemental research 
-- Placement on the website
+Work has begun on the transcript for Episode Three. The same workflow is being used:  
+- Auto‑generate transcript in Adobe Premiere  
+- Manually review and correct for accuracy  
+
+This transcript will follow immediately after Episode Two’s completion.
 
 ## Website Development 
 
