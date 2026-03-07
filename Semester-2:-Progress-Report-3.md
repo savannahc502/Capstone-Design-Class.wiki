@@ -8,7 +8,6 @@ This timeline reflects progress made since the previous report and highlights ne
 (Condensed for brevity; full details available in earlier reports.)
 
 | Date        | Milestone Description                                                                 |
-	@@ -22,48 +22,51 @@ This timeline reflects progress made since the previous report and highlights ne
 | 2025-10-27  | _**Progress Report #3**_                                                              |
 | 2025-11-02  | _**Progress Report #4**_                                                              |
 | 2026-02-03  | _**Progress Report #5**_                                                              |
@@ -26,6 +25,7 @@ The editing of the transcriptst were taking way too long. During a meeting with 
 We now have the final audio and transcript for episode one with LaKysha, and it’s ready to be added to the website. This episode will serve as our test case - we’ll iteratively adjust the placement of the podcast and its upcoming supplemental research on the site until we’re satisfied with a format that can be replicated for future episodes.
 
 Final Audio: [Link](https://drive.google.com/file/d/12J5VmfcmusJCTorIDcfExilMPaosd3sI/view?usp=drive_link)
+
 Final Transcript: [Link]
 
 Next steps include:
@@ -49,7 +49,7 @@ Next steps include:
 
 The recording of episode three was completed on February 17th, 2026. 
 
-Since this recording was done in the sound studio, we have not yet recieved a raw or edited audio file of the session. On March 6th, 2026, an email was sent to the sound studio to request the file so it can be sent to our editors. 
+Since this recording was done in the sound studio, we have not yet received a raw or edited audio file of the session. On March 6th, 2026, an email was sent to the sound studio to request the file so it could be sent to our editors. 
 
 Next steps include: 
 - Awaiting the raw audio
@@ -57,5 +57,7 @@ Next steps include:
 - Await the edited audio 
 - Supplemental research 
 - Placement on the website
+
+## Fourth Episode (Weiling) 
 
 ## Website Development 
