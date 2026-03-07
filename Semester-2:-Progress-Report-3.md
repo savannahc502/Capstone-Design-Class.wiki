@@ -61,3 +61,5 @@ Next steps include:
 ## Fourth Episode (Weiling) 
 
 ## Website Development 
+
+The draft of our website is now live! A working website link to our Wix site can be found here: https://hadley-raebalmes.wixsite.com/layer8lounge
