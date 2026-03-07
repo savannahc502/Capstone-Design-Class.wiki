@@ -31,8 +31,8 @@ Final Audio: [Link](https://drive.google.com/file/d/12J5VmfcmusJCTorIDcfExilMPao
 Final Transcript: [Link]
 
 Next steps include:
-- [] Supplemental research 
-- [] Testing placement on the website
+- [ ] Supplemental research 
+- [ ] Testing placement on the website
 
 ## Second Episode (Molly) 
 
