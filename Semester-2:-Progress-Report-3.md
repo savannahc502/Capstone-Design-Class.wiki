@@ -31,8 +31,8 @@ Final Audio: [Link](https://drive.google.com/file/d/12J5VmfcmusJCTorIDcfExilMPao
 Final Transcript: [Link]
 
 Next steps include:
-- Supplemental research 
-- Testing placement on the website
+- [] Supplemental research 
+- [] Testing placement on the website
 
 ## Second Episode (Molly) 
 
@@ -43,9 +43,9 @@ The transcript has been completed.
 * Final Transcript: [Link]
 
 Next steps include: 
-- Awaiting to review the final audio
-- Supplemental research 
-- Placement on the website
+- [] Awaiting to review the final audio
+- [] Supplemental research 
+- [] Placement on the website
 
 ## Third Episode (Ginter) 
 
@@ -54,13 +54,26 @@ The recording of episode three was completed on February 17th, 2026.
 Since this recording was done in the sound studio, we have not yet received a raw or edited audio file of the session. On March 6th, 2026, an email was sent to the sound studio to request the file so it could be sent to our editors. 
 
 Next steps include: 
-- Awaiting the raw audio
-- Create the transcript
-- Await the edited audio 
-- Supplemental research 
-- Placement on the website
+- [] Awaiting the raw audio
+- [] Create the transcript
+- [] Await the edited audio 
+- [] Supplemental research 
+- [] Placement on the website
 
 ## Fourth Episode (Weiling) 
+
+The recording of episode four was completed on March 3rd, 2026. 
+
+We have sent an email to the Wave Radio Station for an update on the editing of the fourth episode. We have requested that radio tech Izzy Hughes be pulled in to help edit alongside Andres Sanchez to help expedite the process.
+* Raw Audio: [Link](https://drive.google.com/file/d/12Yo0yANmK11tC0o4-TaRxCtvFtPlnNGD/view?usp=drive_link)
+
+The transcript has been completed. 
+* Final Transcript: [Link]
+
+Next steps include: 
+- [] Awaiting to review the final audio
+- [] Supplemental research 
+- [] Placement on the website
 
 ## Website Development 
 
