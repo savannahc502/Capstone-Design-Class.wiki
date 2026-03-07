@@ -3,6 +3,7 @@
 <img width="383" height="390.5" alt="layer8lounge" src="https://github.com/user-attachments/assets/e6b1925f-a33f-42eb-89fa-f41001726ce8" />
 
 - Planning Sheet continues to be actively maintained for outreach tracking, milestone planning, and guest coordination.  
+  - The planning sheet can be found [here](https://docs.google.com/spreadsheets/d/1lGAnB_QXWuofJ6_Hcv6FGxfJS9DuF8rIYkKOWSFudQ8/edit?usp=sharing)
 - Podcast Title: **Layer 8 Lounge**
 
 # Project Milestones
