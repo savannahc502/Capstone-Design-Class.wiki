@@ -1,8 +1,6 @@
 # Initial Research  
 [Topic 1 - Cybersecurity Podcast](https://github.com/savannahc502/Capstone-Design-Class/wiki/Topic-1---Cybersecurity-Podcast)
 
-[Topic 2 - The Vulnerabilities of Modern Vehicles](https://github.com/savannahc502/Capstone-Design-Class/wiki/Topic-2---The-Vulnerabilities-of-Modern-Vehicles)
-
 [Literature Review](https://github.com/savannahc502/Capstone-Design-Class/wiki/Literature-Review)
 
 # Methodology 
