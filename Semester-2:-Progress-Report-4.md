@@ -34,7 +34,10 @@ This timeline reflects progress made since the previous report and highlights ne
 | 7 | [Oliver](https://docs.google.com/document/d/1cOZBMhj6Ke2crvyvLx2zFKiTWG_94N_CiGu504OiITc/edit?usp=drive_link) | Security Engineering |  |  |  |
 | 8 | [Duane](https://docs.google.com/document/d/1bmMDr48A5QoaW_xr4V-jNu1tfUivDXhmiVOXWS0jr5g/edit?usp=drive_link) | Defensive vs. Offensive Security |  |  |  |
 
+## Editing Timeline Update
+We’ve been in contact with Andres and Izzy at the radio station, and they’ve confirmed that Episodes 2 and 5 will be completed by the end of the upcoming week. As of today (March 4, 2026), Episode 6 -- featuring Laila -- has been successfully recorded. The audio from that session now needs to be sent to the station’s technical team for editing.
 
+On Monday, April 6, Savannah will join Izzy Hughes at the radio station to learn more about the audio‑editing process. This hands‑on experience will help deepen her understanding of the production workflow. It may serve as valuable material for reflection in the final paper or website component of the capstone project.
 
 # Website Development 
 
