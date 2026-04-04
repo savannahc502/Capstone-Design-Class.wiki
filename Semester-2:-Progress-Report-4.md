@@ -23,16 +23,16 @@ This timeline reflects progress made since the previous report and highlights ne
 
 # Episode Production Updates
 
-| Episode # | Scripts (Links) | Topic | Raw Audio | Edited Audio | Transcript |
+| Episode # | Scripts | Topic | Raw Audio | Edited Audio | Transcript |
 |-----------|------------------|--------|-----------|--------------|------------|
-| 1 | LaKysha | GRC and Risk Assessment | [Link](https://drive.google.com/file/d/1TDGa0_ZGcvzSIaqTkywIleGA9itjwxXi/view?usp=sharing) | [Link](https://drive.google.com/file/d/12J5VmfcmusJCTorIDcfExilMPaosd3sI/view?usp=sharing) | [Episode One Transcript](https://docs.google.com/document/d/1uUKFcHixzZlLuuV47PhFjfcx-iKc50IBTA86fEUcQvk/edit?usp=drive_link) |
-| 2 | Molly | SOC Analyst | [Link](https://drive.google.com/file/d/1TDGa0_ZGcvzSIaqTkywIleGA9itjwxXi/view?usp=drive_link) |  | [Episode Two Transcript](https://docs.google.com/document/d/1_X0sGssEmmK8aVkDr-XdOLwVJ9r3SGpa01vQ-pqKF9I/edit?usp=drive_link) |
-| 3 | Ginter | Networking | [Link](https://drive.google.com/drive/folders/17X4Hc2I0TUSSf4iMkeZ0UyRVIOXQbYoW?usp=drive_link) | [Link](https://drive.google.com/file/d/1eIT6Mfu6oNpczSTPYXFk0xDALSPBbCGt/view?usp=drive_link) | [Episode Three Transcript](https://docs.google.com/document/d/1h0BuEwOOmTFbP8IW4qyPvDW_84HbvfLR5qtsgA6JA2w/edit?usp=sharing) |
-| 4 | Weiling | Digital Humanities | [Link](https://drive.google.com/file/d/12Yo0yANmK11tC0o4-TaRxCtvFtPlnNGD/view?usp=drive_link) | [Link](https://drive.google.com/file/d/1Tb22m9eWSNVSPDXElc1r3zbNv9YZx78g/view?usp=drive_link) | [Episode Four Transcript](https://docs.google.com/document/d/1H2hf9rFY9vkIBcSm4p5eQ6YkCA77l7I3d9VEttmIt7E/edit?usp=drive_link) |
-| 5 | Jess | GRC | [Link](https://drive.google.com/drive/folders/1bnEu1-sUXPbRrWOLmE7Xlp-cnK77166E?usp=drive_link) |  | [Episode Five Transcript](https://docs.google.com/document/d/1t-mLoKthYEnN4hKZCazxzOLHhE61Hu-fGmST0DniqIg/edit?usp=sharing) |
-| 6 | Laila | Security Advisory Consulting, Digital Forensics | [Link](https://drive.google.com/drive/u/0/folders/1yU2S_GWi4QJSL99P10Oc47_k0dAFlwLP) |  | [Episode Six Transcript](https://docs.google.com/document/d/1HUMaL6p7yTR6CSgYuRuJsJ_iQVIkSJFkFtprijdJC4Q/edit?usp=sharing) |
-| 7 | Oliver | Security Engineering |  |  |  |
-| 8 | Duane | Defensive vs. Offensive Security |  |  |  |
+| 1 | [LaKysha](https://docs.google.com/document/d/1oqjjPS7baHcDlLIpXdAFLPWsSAhxgvSEDCq43iNQEuM/edit?usp=sharing) | GRC and Risk Assessment | [Link](https://drive.google.com/file/d/1TDGa0_ZGcvzSIaqTkywIleGA9itjwxXi/view?usp=sharing) | [Link](https://drive.google.com/file/d/12J5VmfcmusJCTorIDcfExilMPaosd3sI/view?usp=sharing) | [Episode One Transcript](https://docs.google.com/document/d/1uUKFcHixzZlLuuV47PhFjfcx-iKc50IBTA86fEUcQvk/edit?usp=drive_link) |
+| 2 | [Molly](https://docs.google.com/document/d/1ocGI0spkd9up-ZK2Wdqds7y4kNzf9iQFtFiYssKMycw/edit?usp=sharing) | SOC Analyst | [Link](https://drive.google.com/file/d/1TDGa0_ZGcvzSIaqTkywIleGA9itjwxXi/view?usp=drive_link) |  | [Episode Two Transcript](https://docs.google.com/document/d/1_X0sGssEmmK8aVkDr-XdOLwVJ9r3SGpa01vQ-pqKF9I/edit?usp=drive_link) |
+| 3 | [Ginter](https://docs.google.com/document/d/1QtC-tS1msCg4n2esHJHB_aRzDycx70pmzfzRm3gjPuA/edit?usp=drive_link) | Networking | [Link](https://drive.google.com/drive/folders/17X4Hc2I0TUSSf4iMkeZ0UyRVIOXQbYoW?usp=drive_link) | [Link](https://drive.google.com/file/d/1eIT6Mfu6oNpczSTPYXFk0xDALSPBbCGt/view?usp=drive_link) | [Episode Three Transcript](https://docs.google.com/document/d/1h0BuEwOOmTFbP8IW4qyPvDW_84HbvfLR5qtsgA6JA2w/edit?usp=sharing) |
+| 4 | [Weiling](https://docs.google.com/document/d/1avvJfkmjYeXn-59WFJr-ECuZ-yzrieQrOvKH_7VorWs/edit?usp=drive_link) | Digital Humanities | [Link](https://drive.google.com/file/d/12Yo0yANmK11tC0o4-TaRxCtvFtPlnNGD/view?usp=drive_link) | [Link](https://drive.google.com/file/d/1Tb22m9eWSNVSPDXElc1r3zbNv9YZx78g/view?usp=drive_link) | [Episode Four Transcript](https://docs.google.com/document/d/1H2hf9rFY9vkIBcSm4p5eQ6YkCA77l7I3d9VEttmIt7E/edit?usp=drive_link) |
+| 5 | [Jess](https://docs.google.com/document/d/1cwD5zjfbS9rwhJvD78trrk-Qmp9mTdaNGf5S6-wJVd8/edit?usp=drive_link) | GRC | [Link](https://drive.google.com/drive/folders/1bnEu1-sUXPbRrWOLmE7Xlp-cnK77166E?usp=drive_link) |  | [Episode Five Transcript](https://docs.google.com/document/d/1t-mLoKthYEnN4hKZCazxzOLHhE61Hu-fGmST0DniqIg/edit?usp=sharing) |
+| 6 | [Laila](https://docs.google.com/document/d/1H4YEBdcqC8BKA8YAAmkDwwrF-BxUDl82410FdAvptts/edit?usp=drive_link) | Security Advisory Consulting, Digital Forensics | [Link](https://drive.google.com/drive/u/0/folders/1yU2S_GWi4QJSL99P10Oc47_k0dAFlwLP) |  | [Episode Six Transcript](https://docs.google.com/document/d/1HUMaL6p7yTR6CSgYuRuJsJ_iQVIkSJFkFtprijdJC4Q/edit?usp=sharing) |
+| 7 | [Oliver](https://docs.google.com/document/d/1cOZBMhj6Ke2crvyvLx2zFKiTWG_94N_CiGu504OiITc/edit?usp=drive_link) | Security Engineering |  |  |  |
+| 8 | [Duane](https://docs.google.com/document/d/1bmMDr48A5QoaW_xr4V-jNu1tfUivDXhmiVOXWS0jr5g/edit?usp=drive_link) | Defensive vs. Offensive Security |  |  |  |
 
 
 
