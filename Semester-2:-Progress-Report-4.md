@@ -23,16 +23,17 @@ This timeline reflects progress made since the previous report and highlights ne
 
 # Episode Production Updates
 
-| Episode # | Scripts (links) | Topic | Raw Audio | Edited Audio | Transcript |
-|-----------|-----------------|-------|-----------|--------------|------------|
-| 1 | LaKysha Pre-Interview Script | GRC and Risk Assessment | Layer8LoungeEp1RoughDraft_01132026.mp3      | Layer8LoungeFullyEdited_EP1.mp3 | Layer Eight Lounge – Episode One Transcript |
-| 2 | Molly Pre-Interview Script  | SOC Analyst | Layer8LoungeEp1RoughDraft_01132026.mp3 |                               | Layer Eight Lounge – Episode Two Transcript |
-| 3 | Ginter Pre-Interview Script | Networking  | Episode 3 - Ginter | 170326LayerEightLoungeEp3.mp3 | Layer Eight Lounge – Episode Three Transcript |
-| 4 | Weiling Pre-Interview Script | Digital Humanities | 03032026SavannahCapstone_mixdown.mp3 | Full audio with Jingle.mp3 | Layer Eight Lounge – Episode Four Transcript |
-| 5 | Jess Pre-Interview Script | GRC | CIAK_031826 | | Layer Eight Lounge – Episode Five Transcript|
-| 6 | Laila Pre-Interview Script | Security Advisory Consulting, Digital Forensics | Episode 6 - Laila |  | Layer Eight Lounge – Episode Six Transcript |
-| 7 | Oliver Pre-Interview Script | Security Engineering |   |   |   |
-| 8 | Duane Pre-Interview Script  | Defensive vs. Offensive Security |  |  |  |
+| Episode # | Scripts (Links) | Topic | Raw Audio | Edited Audio | Transcript |
+|-----------|------------------|--------|-----------|--------------|------------|
+| 1 | LaKysha | GRC and Risk Assessment | [Layer8LoungeEp1RoughDraft_01132026.mp3](https://drive.google.com/file/d/1TDGa0_ZGcvzSIaqTkywIleGA9itjwxXi/view?usp=sharing) | [Layer8LoungeFullyEdited_EP1.mp3](https://drive.google.com/file/d/12J5VmfcmusJCTorIDcfExilMPaosd3sI/view?usp=sharing) | [Layer Eight Lounge – Episode One Transcript](https://docs.google.com/document/d/1uUKFcHixzZlLuuV47PhFjfcx-iKc50IBTA86fEUcQvk/edit?usp=drive_link) |
+| 2 | Molly | SOC Analyst | [Layer8LoungeEp2RoughDraft_01132026.mp3](https://drive.google.com/file/d/1TDGa0_ZGcvzSIaqTkywIleGA9itjwxXi/view?usp=drive_link) |  | [Layer Eight Lounge – Episode Two Transcript](https://docs.google.com/document/d/1_X0sGssEmmK8aVkDr-XdOLwVJ9r3SGpa01vQ-pqKF9I/edit?usp=drive_link) |
+| 3 | Ginter | Networking | [Episode 3 - Ginter](https://drive.google.com/drive/folders/17X4Hc2I0TUSSf4iMkeZ0UyRVIOXQbYoW?usp=drive_link) | [170326LayerEightLoungeEp3.mp3](https://drive.google.com/file/d/1eIT6Mfu6oNpczSTPYXFk0xDALSPBbCGt/view?usp=drive_link) | [Layer Eight Lounge – Episode Three Transcript](https://docs.google.com/document/d/1h0BuEwOOmTFbP8IW4qyPvDW_84HbvfLR5qtsgA6JA2w/edit?usp=sharing) |
+| 4 | Weiling | Digital Humanities | [03032026SavannahCapstone_mixdown.mp3](https://drive.google.com/file/d/12Yo0yANmK11tC0o4-TaRxCtvFtPlnNGD/view?usp=drive_link) | [Full audio with Jingle.mp3](https://drive.google.com/file/d/1Tb22m9eWSNVSPDXElc1r3zbNv9YZx78g/view?usp=drive_link) | [Layer Eight Lounge – Episode Four Transcript](https://docs.google.com/document/d/1H2hf9rFY9vkIBcSm4p5eQ6YkCA77l7I3d9VEttmIt7E/edit?usp=drive_link) |
+| 5 | Jess | GRC | [CIAK_031826](https://drive.google.com/drive/folders/1bnEu1-sUXPbRrWOLmE7Xlp-cnK77166E?usp=drive_link) |  | [Layer Eight Lounge – Episode Five Transcript](https://docs.google.com/document/d/1t-mLoKthYEnN4hKZCazxzOLHhE61Hu-fGmST0DniqIg/edit?usp=sharing) |
+| 6 | Laila | Security Advisory Consulting, Digital Forensics | [Episode 6 - Laila](https://drive.google.com/drive/u/0/folders/1yU2S_GWi4QJSL99P10Oc47_k0dAFlwLP) |  | [Layer Eight Lounge – Episode Six Transcript](https://docs.google.com/document/d/1HUMaL6p7yTR6CSgYuRuJsJ_iQVIkSJFkFtprijdJC4Q/edit?usp=sharing) |
+| 7 | Oliver | Security Engineering |  |  |  |
+| 8 | Duane | Defensive vs. Offensive Security |  |  |  |
+
 
 
 # Website Development 
