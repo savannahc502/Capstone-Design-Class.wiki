@@ -23,6 +23,16 @@ This timeline reflects progress made since the previous report and highlights ne
 
 # Episode Production Updates
 
+| Episode # | Scripts (links) | Topic | Raw Audio | Edited Audio | Transcript |
+|-----------|-----------------|-------|-----------|--------------|------------|
+| 1 | LaKysha Pre-Interview Script | GRC and Risk Assessment | Layer8LoungeEp1RoughDraft_01132026.mp3      | Layer8LoungeFullyEdited_EP1.mp3 | Layer Eight Lounge – Episode One Transcript |
+| 2 | Molly Pre-Interview Script  | SOC Analyst | Layer8LoungeEp1RoughDraft_01132026.mp3 |                               | Layer Eight Lounge – Episode Two Transcript |
+| 3 | Ginter Pre-Interview Script | Networking  | Episode 3 - Ginter | 170326LayerEightLoungeEp3.mp3 | Layer Eight Lounge – Episode Three Transcript |
+| 4 | Weiling Pre-Interview Script | Digital Humanities | 03032026SavannahCapstone_mixdown.mp3 | Full audio with Jingle.mp3 | Layer Eight Lounge – Episode Four Transcript |
+| 5 | Jess Pre-Interview Script | GRC | CIAK_031826 | | Layer Eight Lounge – Episode Five Transcript|
+| 6 | Laila Pre-Interview Script | Security Advisory Consulting, Digital Forensics | Episode 6 - Laila |  | Layer Eight Lounge – Episode Six Transcript |
+| 7 | Oliver Pre-Interview Script | Security Engineering |   |   |   |
+| 8 | Duane Pre-Interview Script  | Defensive vs. Offensive Security |  |  |  |
 
 
 # Website Development 
