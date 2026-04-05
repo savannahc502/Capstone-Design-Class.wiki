@@ -39,12 +39,43 @@ We’ve been in contact with Andres and Izzy at the radio station, and they’ve
 
 On Monday, April 6, Savannah will join Izzy Hughes at the radio station to learn more about the audio‑editing process. This hands‑on experience will help deepen her understanding of the production workflow. It may serve as valuable material for reflection in the final paper or website component of the capstone project.
 
-# Website Development 
+<img width="274" height="234" alt="image" src="https://github.com/user-attachments/assets/a8bc1fa5-4cf7-43be-a9e7-f21dc93f6840" />
 
-The draft of our website is now live! A working website link to our Wix site can be found here: https://hadley-raebalmes.wixsite.com/layer8lounge
+# Website Development 
+Hadley continues to make steady progress on the website’s formatting. The sidebar has been improved, and she is actively exploring additional layout options for the episode pages. Our working Wix site can be accessed here: https://hadley-raebalmes.wixsite.com/layer8lounge. Once the research for LaKysha’s episode is complete, we will be ready to integrate that content into the site and continue refining the overall design.
 
 # Outreach & Guest Coordination
+Outreach efforts have continued steadily, while slowing down towards the end of the semester, with several new developments in guest scheduling and follow‑up communication.
+* Sessions were previously scheduled with Duane and Oliver; however, both guests were unable to attend their planned recording times due to separate unforeseen conflicts.
+* Oliver has since been successfully rescheduled for Monday, April 6, and we anticipate completing his recording on that date.
+* We are currently awaiting a response from Duane to confirm a new recording time.
 
+In addition to industry professionals, we are expanding our guest list to include student perspectives. We have reached out to Lily and Grant to discuss their capstone projects, and scheduling for their interviews is now in progress.
 
 # Immediate Next Steps
+We have set out some immediate next steps to target between this progress report and the next: 
+* [ ] Send Episode 6 audio to the radio station’s technical team for editing.
+* [ ] Record Oliver’s episode on April 6 and transcribe/follow up on editing. 
+* [ ] Follow up with Duane to secure a new recording date.
+* [ ] Finalize scheduling for student interviews with Lily and Grant.
+* [ ] Continue website development, including integrating LaKysha’s episode content once research is complete.
+* [ ] Begin drafting final individual episode research.
+* [ ] Finish episode 2-6 transcriptions.
 
+Since we have about a month left to wrap up the project, we've laid out some target deadlines for the last deliverables through the month of April: 
+
+| April Date | Task | 
+| ----- | ---- |
+| 4/11/2026 | Transcribe Episodes 2-6 |
+| 4/11/2026 | Supplemental research for all episodes |
+| 4/11/2026 | Upload all materials to website |
+| 4/13/2026 | Presentation 2 |  
+| 4/13/2026 | Progress Report 5 |  
+| 4/18/2026 | Ensure timeliness of final audio edits |
+| 4/18/2026 | Finalize website |
+| 4/20/2026 | Final Paper |  
+| 4/27/2026 | Showcase materials |  
+
+
+</body>
+</html>
