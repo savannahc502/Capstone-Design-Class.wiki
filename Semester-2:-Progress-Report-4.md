@@ -20,6 +20,7 @@ This timeline reflects progress made since the previous report and highlights ne
 | 2026-03-27  | NEW → Furkan Capstone Advisor Meeting #3 |
 | 2026-04-04  | NEW → [Episode 6 Recording with Laila Martinez](https://drive.google.com/drive/u/0/folders/1yU2S_GWi4QJSL99P10Oc47_k0dAFlwLP) |
 
+Since the last progress report, we've interviewed both Jess Turner and Laila Martinez, which means we've hit our minimum goal of six episodes for the podcast. We've also completed our class assignments, the 'Preliminary Results' paper and the 'Midterm Presentation'. We provided these updates to our advisor, Furkan, during our latest meeting on March 27th. 
 
 # Episode Production Updates
 
