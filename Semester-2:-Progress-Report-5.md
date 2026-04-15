@@ -1,4 +1,4 @@
-# Cybersecurity Podcast Progress Report #4
+# Cybersecurity Podcast Progress Report #5
 
 <img width="383" height="390.5" alt="layer8lounge" src="https://github.com/user-attachments/assets/e6b1925f-a33f-42eb-89fa-f41001726ce8" />
 
@@ -14,11 +14,13 @@ This timeline reflects progress made since the previous report and highlights ne
 | 2026-02-03  | [Semester 2: Progress Report 1](https://github.com/savannahc502/Capstone-Design-Class/wiki/Semester-2%3A-Progress-Report-1) |
 | 2026-02-16  | [Semester 2: Progress Report 2](https://github.com/savannahc502/Capstone-Design-Class/wiki/Semester-2%3A-Progress-Report-2) |                      
 | 2026-03-03  | [Semester 2: Progress Report 3](https://github.com/savannahc502/Capstone-Design-Class/wiki/Semester-2%3A-Progress-Report-3)|
-| 2026-03-09  | NEW → [Preliminary Results Paper](https://docs.google.com/document/d/1bbhC31YV--HF1YBsk3Ayzw17XeUvsLOsiJfb0rpgOW4/edit?usp=drive_link) |
-| 2026-03-09  | NEW → [Midterm Presentation](https://drive.google.com/file/d/1Pkmqi8BZ8I70GGjeiLCLrahrpHB4z0Mu/view?usp=drive_link) |
-| 2026-03-18  | NEW → [Episode 5 Recording with Jess Turner](https://drive.google.com/drive/u/0/folders/1ukW8mThLQYGxVBBhZ6zsbLtyNVtJSbcj) |
-| 2026-03-27  | NEW → Furkan Capstone Advisor Meeting #3 |
-| 2026-04-04  | NEW → [Episode 6 Recording with Laila Martinez](https://drive.google.com/drive/u/0/folders/1yU2S_GWi4QJSL99P10Oc47_k0dAFlwLP) |
+| 2026-03-09  | [Preliminary Results Paper](https://docs.google.com/document/d/1bbhC31YV--HF1YBsk3Ayzw17XeUvsLOsiJfb0rpgOW4/edit?usp=drive_link) |
+| 2026-03-09  | [Midterm Presentation](https://drive.google.com/file/d/1Pkmqi8BZ8I70GGjeiLCLrahrpHB4z0Mu/view?usp=drive_link) |
+| 2026-03-18  | [Episode 5 Recording with Jess Turner](https://drive.google.com/drive/u/0/folders/1ukW8mThLQYGxVBBhZ6zsbLtyNVtJSbcj) |
+| 2026-03-27  | Furkan Capstone Advisor Meeting #3 |
+| 2026-04-04  | [Episode 6 Recording with Laila Martinez](https://drive.google.com/drive/u/0/folders/1yU2S_GWi4QJSL99P10Oc47_k0dAFlwLP) |
+| 2026-05-06  | NEW → [Episode 7 Recording with Oliver Mustoe] |
+| 2026-05-16  | NEW → [Episode 8 Recording with Lily Pouliot & Grant Chandler] |
 
 Since the last progress report, we've interviewed Oliver Mustoe, and we have a recording with Lily Pouliot & Grant Chandler, which means we've exceeded our minimum goal of six episodes for the podcast. We've also completed all of our class assignments to date.
 
