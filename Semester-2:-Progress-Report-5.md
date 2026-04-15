@@ -61,9 +61,9 @@ As we near the end of the semester, we need to plan out our next steps to get ev
 | 4/27/2026 | 4/27/2026 | Showcase materials |
 
 We took a look at these assignments and assessed what the dependencies would be for completion. Since we knew we could complete the first three assignments during today's (4/15/2026) meeting, we evaluated what needs to be done for each episode: 
-[ ] Transcript
-[ ] Topic Research & Terminology 
-[ ] Information/Biography on Interviewee
+* [ ] Transcript
+* [ ] Topic Research & Terminology 
+* [ ] Information/Biography on Interviewee
 
 Instead of splitting each subtask up, we decided to split the workload between the two of us (Savannah with episodes 1-4, and Hadley with episodes 5-8). 
 
