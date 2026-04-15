@@ -56,7 +56,7 @@ We have set out some immediate next steps to target between this progress report
 Since we have just a couple weeks left to wrap up the project, we've laid out some target deadlines for the last deliverables through the month of April: 
 
 | April Date | Task | 
-| ----- | ---- |  
+| ---------- | ---- |  
 | 4/18/2026 | Ensure timeliness of final audio edits |
 | 4/18/2026 | Finalize website |
 | 4/20/2026 | Final Paper |  
