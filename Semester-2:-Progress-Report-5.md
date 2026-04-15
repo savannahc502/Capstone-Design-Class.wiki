@@ -60,4 +60,13 @@ As we near the end of the semester, we need to plan out our next steps to get ev
 | 4/20/2026 | 4/22/2026 | Final Paper |
 | 4/27/2026 | 4/27/2026 | Showcase materials |
 
-Since we have just a couple weeks left to wrap up the project, we've laid out some target deadlines for the last deliverables through the month of April: 
+We took a look at these assignments and assessed what the dependencies would be for completion. Since we knew we could complete the first three assignments during today's (4/15/2026) meeting, we evaluated what needs to be done for each episode: 
+[ ] Transcript
+[ ] Topic Research & Terminology 
+[ ] Information/Biography on Interviewee
+
+Instead of splitting each subtask up, we decided to split the workload between the two of us (Savannah with episodes 1-4, and Hadley with episodes 5-8). 
+
+We have several meetings in the upcoming week to make sure that we get the supplemental materials (transcripts, research, biographies) completed before April 22nd. After that, we can use the transcripts to collect data and write the Final Paper together on April 22nd. 
+
+During our meetings on April 20th and 22nd, we will re-asses what is left and work collaboratively on uploading all content to the website in a manner that is cohesive to the layout/design that Hadley has been working on. 
