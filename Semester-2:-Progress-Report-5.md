@@ -19,8 +19,8 @@ This timeline reflects progress made since the previous report and highlights ne
 | 2026-03-18  | [Episode 5 Recording with Jess Turner](https://drive.google.com/drive/u/0/folders/1ukW8mThLQYGxVBBhZ6zsbLtyNVtJSbcj) |
 | 2026-03-27  | Furkan Capstone Advisor Meeting #3 |
 | 2026-04-04  | [Episode 6 Recording with Laila Martinez](https://drive.google.com/drive/u/0/folders/1yU2S_GWi4QJSL99P10Oc47_k0dAFlwLP) |
-| 2026-05-06  | NEW → [Episode 7 Recording with Oliver Mustoe] |
-| 2026-05-16  | NEW → [Episode 8 Recording with Lily Pouliot & Grant Chandler] |
+| 2026-05-06  | NEW → Episode 7 Recording with Oliver Mustoe |
+| 2026-05-16  | NEW → Episode 8 Recording with Lily Pouliot & Grant Chandler |
 
 Since the last progress report, we've interviewed Oliver Mustoe, and we have a recording with Lily Pouliot & Grant Chandler, which means we've exceeded our minimum goal of six episodes for the podcast. We've also completed all of our class assignments to date.
 
@@ -35,13 +35,10 @@ Since the last progress report, we've interviewed Oliver Mustoe, and we have a r
 | 5 | [Jess](https://docs.google.com/document/d/1cwD5zjfbS9rwhJvD78trrk-Qmp9mTdaNGf5S6-wJVd8/edit?usp=drive_link) | GRC | [Link](https://drive.google.com/drive/folders/1bnEu1-sUXPbRrWOLmE7Xlp-cnK77166E?usp=drive_link) |  | [Episode Five Transcript](https://docs.google.com/document/d/1t-mLoKthYEnN4hKZCazxzOLHhE61Hu-fGmST0DniqIg/edit?usp=sharing) |
 | 6 | [Laila](https://docs.google.com/document/d/1H4YEBdcqC8BKA8YAAmkDwwrF-BxUDl82410FdAvptts/edit?usp=drive_link) | Security Advisory Consulting, Digital Forensics | [Link](https://drive.google.com/drive/u/0/folders/1yU2S_GWi4QJSL99P10Oc47_k0dAFlwLP) |  | [Episode Six Transcript](https://docs.google.com/document/d/1HUMaL6p7yTR6CSgYuRuJsJ_iQVIkSJFkFtprijdJC4Q/edit?usp=sharing) |
 | 7 | [Oliver](https://docs.google.com/document/d/1cOZBMhj6Ke2crvyvLx2zFKiTWG_94N_CiGu504OiITc/edit?usp=drive_link) | Security Engineering |  |  |  |
-| 8 | [Lily & Grant] | Students at Champlain College |  |  |  |
+| 8 | Lily & Grant | Students at Champlain College |  |  |  |
 
 ## Editing Timeline Update
 We’ve been in contact with Andres and Izzy at the radio station, and they’ve completed episodes 1-5. As of today (April 15, 2026), Episode 7 -- featuring Oliver -- has been successfully recorded. The audio from that session now needs to be sent to the station’s technical team for editing.
-
-
-<img width="274" height="234" alt="image" src="https://github.com/user-attachments/assets/a8bc1fa5-4cf7-43be-a9e7-f21dc93f6840" />
 
 # Website Development 
 Hadley continues to make steady progress on the website’s formatting. Our working Wix site can be accessed here: https://hadley-raebalmes.wixsite.com/layer8lounge. Spotify integration has been underway, and it is being displayed on the website with all completed episode files.
