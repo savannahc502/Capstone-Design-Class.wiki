@@ -50,4 +50,4 @@ This page outlines our approach to planning and producing a cybersecurity podcas
 
 # Final Updates
 
-[[Final Presentation, Website Link, Spotify Page, and ITS Website]]
+[[Final Deliverables and Archives]]
