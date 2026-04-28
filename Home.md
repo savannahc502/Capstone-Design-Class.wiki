@@ -11,10 +11,6 @@ We went into this semester dead-set on our idea for a cybersecurity podcast. How
 
 [[Topic 2 - The Vulnerabilities of Modern Vehicles]]
 
-## Planning Document
-
-Using a [Google Sheets document](https://docs.google.com/spreadsheets/d/1lGAnB_QXWuofJ6_Hcv6FGxfJS9DuF8rIYkKOWSFudQ8/edit?usp=sharing), we have begun planning out our intended guests for the podcast as well as a timeline for completion. This document is used for general tracking purposes. 
-
 # Literature Review
 
 After selecting the Cybersecurity Podcast as our capstone project, we had to begin a background investigation to understand what solutions already exist for our [problem statement](https://github.com/savannahc502/Capstone-Design-Class/wiki/Topic-1---Cybersecurity-Podcast#problem-statement). By analyzing previous work (academic papers, online articles, or practical implementations) we can identify gaps, limitations, or unexplored areas that justify the need for our own project. The goal is to show how our work builds upon or diverges from existing efforts, and why it still adds value.
