@@ -12,7 +12,7 @@ Link to final paper will be added here once uploaded.
 
 Website Page: https://hadley-raebalmes.wixsite.com/layer8lounge
 
-Spotify Page: 
+Spotify Page: https://open.spotify.com/show/2SQALuTPICoyMamHEWJXmY?si=e5ea27b2579f4331
 
 # ITS Website Page
 
